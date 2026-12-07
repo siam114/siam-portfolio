@@ -319,5 +319,26 @@
       liveUrl: "https://fiverr-rewrite.vercel.app/",
       githubUrl: "https://github.com/siam114/Fiverr-Rewrite",
     },
+    {
+      id: "medicore-hms",
+      title: "MediCore HMS – Hospital Information Management System",
+      category: "custom",
+      description:
+        "Integrated hospital management platform for tertiary care hospitals, multi-specialty clinics, and research centers. Includes a modern dashboard, patient and doctor management, appointment scheduling, emergency care, and digital healthcare workflows built for scale.",
+      image: "assets/images/medicore-hms.jpeg",
+      tags: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "MongoDB",
+        "HTML",
+        "Tailwind CSS",
+        "Render",
+        "Google Cloud",
+      ],
+      liveUrl: "https://medi-core-taupe.vercel.app/",
+      githubUrl: "https://github.com/siam114/MediCore-HMS",
+    },
   ];
 })();
