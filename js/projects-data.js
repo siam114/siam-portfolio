@@ -301,5 +301,23 @@
       liveUrl: "https://nexusagency-five.vercel.app/",
       githubUrl: "https://github.com/siam114/nexus-agency",
     },
+    {
+      id: "fiverr-rewrite",
+      title: "Fiverr Rewrite – Fiverr Message Checker & Rewriter",
+      category: "custom",
+      description:
+        "Modern web application for Fiverr freelancers that detects restricted words and rewrites messages into safer alternatives. Includes real-time auto-checking, bulk checking, advanced mode, AI text generation, and a responsive dashboard.",
+      image: "assets/images/fiverr-rewrite.jpeg",
+      tags: [
+        "React",
+        "JavaScript",
+        "AI Integration",
+        "UI/UX Design",
+        "Text Processing",
+        "Responsive Design",
+      ],
+      liveUrl: "https://fiverr-rewrite.vercel.app/",
+      githubUrl: "https://github.com/siam114/Fiverr-Rewrite",
+    },
   ];
 })();
