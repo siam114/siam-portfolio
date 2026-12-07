@@ -137,41 +137,6 @@
       githubUrl: null,
     },
     {
-      id: "homez",
-      title: "Homez",
-      category: "custom",
-      categoryLabel: "Custom Website / Landing Page",
-      description:
-        "Modern real estate landing page designed from Figma and built from scratch with HTML, CSS, and JavaScript. Structured sections, a clean visual hierarchy, modern UI components, custom JavaScript interactions, and a fully responsive layout deliver a smooth, polished user journey.",
-      image: "assets/images/homez.jpeg",
-      tags: ["HTML5", "CSS3", "JavaScript"],
-      liveUrl: "https://homez-landing-page-theta.vercel.app/",
-      githubUrl: "https://github.com/siam114/Homez-landing-page",
-    },
-    {
-      id: "software-chamber-portfolio",
-      title: "Software Chamber Portfolio",
-      category: "custom",
-      description:
-        "Company portfolio website designed and developed as a job task using Next.js, React, TypeScript, and Tailwind CSS. It delivers a clean, responsive interface with visual hierarchy, UI sections, and smooth interactions for a polished marketing site.",
-      image: "assets/images/chamber.jpeg",
-      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-      liveUrl: "https://software-chamber-portfolio-website.vercel.app/",
-      githubUrl:
-        "https://github.com/siam114/software-chamber-portfolio-website",
-    },
-    {
-      id: "cineverse",
-      title: "CineVerse",
-      category: "custom",
-      description:
-        "CineVerse is a modern movie-themed homepage built as a practice project to improve my Figma-to-frontend skills. It translates a visual design into a responsive interface with a hero banner, trending and featured movie sections, movie cards, and a working search bar.",
-      image: "assets/images/cineverse.jpeg",
-      tags: ["React", "Vite", "Tailwind CSS", "Axios"],
-      liveUrl: "https://cine-verse-flax.vercel.app/",
-      githubUrl: "https://github.com/siam114/CineVerse-",
-    },
-    {
       id: "ancestral-and-more",
       title: "Ancestral & More",
       category: "shopify",
@@ -339,6 +304,41 @@
       ],
       liveUrl: "https://medi-core-taupe.vercel.app/",
       githubUrl: "https://github.com/siam114/MediCore-HMS",
+    },
+    {
+      id: "homez",
+      title: "Homez",
+      category: "custom",
+      categoryLabel: "Custom Website / Landing Page",
+      description:
+        "Modern real estate landing page designed from Figma and built from scratch with HTML, CSS, and JavaScript. Structured sections, a clean visual hierarchy, modern UI components, custom JavaScript interactions, and a fully responsive layout deliver a smooth, polished user journey.",
+      image: "assets/images/homez.jpeg",
+      tags: ["HTML5", "CSS3", "JavaScript"],
+      liveUrl: "https://homez-landing-page-theta.vercel.app/",
+      githubUrl: "https://github.com/siam114/Homez-landing-page",
+    },
+    {
+      id: "software-chamber-portfolio",
+      title: "Software Chamber Portfolio",
+      category: "custom",
+      description:
+        "Company portfolio website designed and developed as a job task using Next.js, React, TypeScript, and Tailwind CSS. It delivers a clean, responsive interface with visual hierarchy, UI sections, and smooth interactions for a polished marketing site.",
+      image: "assets/images/chamber.jpeg",
+      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      liveUrl: "https://software-chamber-portfolio-website.vercel.app/",
+      githubUrl:
+        "https://github.com/siam114/software-chamber-portfolio-website",
+    },
+    {
+      id: "cineverse",
+      title: "CineVerse",
+      category: "custom",
+      description:
+        "CineVerse is a modern movie-themed homepage built as a practice project to improve my Figma-to-frontend skills. It translates a visual design into a responsive interface with a hero banner, trending and featured movie sections, movie cards, and a working search bar.",
+      image: "assets/images/cineverse.jpeg",
+      tags: ["React", "Vite", "Tailwind CSS", "Axios"],
+      liveUrl: "https://cine-verse-flax.vercel.app/",
+      githubUrl: "https://github.com/siam114/CineVerse-",
     },
   ];
 })();
